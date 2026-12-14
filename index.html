@@ -3,34 +3,36 @@
 <head>
 <meta charset="utf-8">
 <title>Sylvain Kabange Mbuya — Data Scientist & AI Engineer</title>
-<meta name="description" content="Portfolio de Sylvain Kabange Mbuya, étudiant en Master 2 Big Data & Data Science. 15 projets IA, NLP, vision, Big Data et MLOps. Recherche un stage PFE 2027.">
+<meta name="description" content="Portfolio de Sylvain Kabange Mbuya, Master 2 Big Data & Data Science. 16 projets IA, NLP, vision, Big Data et full stack, avec démos. Recherche un stage PFE 2027.">
 <meta property="og:title" content="Sylvain Kabange Mbuya · Data Scientist & AI Engineer">
-<meta property="og:description" content="15 projets IA, Big Data et MLOps. Recherche un stage PFE 2027.">
+<meta property="og:description" content="16 projets IA, Big Data et full stack, avec démos. Recherche un stage PFE 2027.">
 <meta name="theme-color" content="#080d24">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sylvain Kabange Mbuya","jobTitle":"Data Scientist & AI Engineer","email":"kabangembuya99@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Sousse","addressCountry":"TN"},"alumniOf":"Horizon School of Digital Technologies","sameAs":["https://github.com/kabangesylvain-ui","https://www.linkedin.com/in/kabange-mbuya-sylvain-a662983b2","https://huggingface.co/sylvain-datascience"]}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f6fb;--surf:#fff;--ink:#0f1a36;--mute:#566385;--line:#dbe2f0;--acc:#2447f5;--acc2:#e7ecff;--hl:#ffc233;--sh:0 1px 2px rgba(15,26,54,.06),0 8px 24px -12px rgba(15,26,54,.18)}
+:root{--bg:#f3f6fb;--surf:#fff;--ink:#0f1a36;--mute:#566385;--line:#dbe2f0;--acc:#2447f5;--acc2:#e7ecff;--hl:#ffc233;--ok:#17a673;--sh:0 1px 2px rgba(15,26,54,.06),0 8px 24px -12px rgba(15,26,54,.18)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1126;--surf:#141c38;--ink:#e9eefc;--mute:#9ba8ca;--line:#27315c;--acc:#869bff;--acc2:#1d2750;--sh:0 8px 24px -12px rgba(0,0,0,.6)}}
 :root[data-theme=dark]{--bg:#0b1126;--surf:#141c38;--ink:#e9eefc;--mute:#9ba8ca;--line:#27315c;--acc:#869bff;--acc2:#1d2750;--sh:0 8px 24px -12px rgba(0,0,0,.6)}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Instrument Sans",system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom,0)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Instrument Sans",system-ui,sans-serif;padding-bottom:calc(64px + env(safe-area-inset-bottom,0))}
 h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;line-height:1.1;margin:0}
 a{color:var(--acc)}button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--hl);color:#0f1a36;padding:8px 14px;border-radius:8px;z-index:50}.skip:focus{left:8px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 #bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--hl);z-index:30}
 .nav{position:fixed;top:0;left:0;right:0;z-index:20;padding-top:env(safe-area-inset-top,0);background:rgba(8,13,36,.72);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav .wrap{display:flex;align-items:center;gap:20px;height:58px}
 .nav b{font:800 18px "Bricolage Grotesque",sans-serif;color:#fff;margin-right:auto}
-.nav a{color:#c5cffa;text-decoration:none;font-size:14px;font-weight:500}.nav a:hover{color:#fff}
+.nav a{color:#c5cffa;text-decoration:none;font-size:14px;font-weight:500;padding:4px 0;border-bottom:2px solid transparent}.nav a:hover,.nav a.on{color:#fff;border-color:var(--hl)}
 .nav .th{background:none;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:8px;padding:4px 10px;font-size:14px}
-@media(max-width:720px){.nav a.n{display:none}}
-.hero{position:relative;overflow:hidden;background:#080d24;color:#fff;padding:calc(120px + env(safe-area-inset-top,0)) 0 84px}
-.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;right:-160px;top:-200px;background:radial-gradient(circle,#2447f5,rgba(36,71,245,0) 68%);opacity:.55}
+@media(max-width:760px){.nav a.n{display:none}}
+.hero{position:relative;overflow:hidden;background:#080d24;color:#fff;padding:calc(120px + env(safe-area-inset-top,0)) 0 70px}
+.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;right:-160px;top:-200px;background:radial-gradient(circle,#2447f5,rgba(36,71,245,0) 68%);opacity:.55;animation:fl 9s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(-40px,30px)}}
 .hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:linear-gradient(90deg,transparent 35%,#000);mask-image:linear-gradient(90deg,transparent 35%,#000)}
 .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}
 @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
@@ -38,11 +40,12 @@ a{color:var(--acc)}button{font:inherit;cursor:pointer}
 .avail i{width:8px;height:8px;border-radius:50%;background:#0f1a36;animation:p 1.6s infinite}
 @keyframes p{50%{opacity:.2}}
 .hero h1{font-size:clamp(42px,7.4vw,80px);font-weight:800;letter-spacing:-.035em;margin:22px 0 10px}
-.role{font:700 clamp(22px,3.4vw,32px)/1.2 "Bricolage Grotesque",sans-serif;color:#9fb2ff;min-height:1.3em;margin-bottom:18px}
+.role{font:700 clamp(22px,3.4vw,32px)/1.2 "Bricolage Grotesque",sans-serif;color:#9fb2ff;min-height:1.3em;margin-bottom:14px}
 .role::after{content:"";display:inline-block;width:3px;height:.9em;background:var(--hl);margin-left:5px;vertical-align:-.1em;animation:p 1s infinite}
-.lead{color:#c5cffa;font-size:18px;max-width:54ch;margin:0 0 28px}
+.route{display:inline-flex;gap:8px;align-items:center;color:#aebaf0;font-size:15px;margin-bottom:14px}.route b{color:#fff}
+.lead{color:#c5cffa;font-size:18px;max-width:54ch;margin:0 0 26px}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;padding:12px 22px;border-radius:11px;font-weight:600;text-decoration:none;border:1px solid currentColor;color:inherit;transition:transform .15s}
+.btn{display:inline-block;padding:12px 22px;border-radius:11px;font-weight:600;text-decoration:none;border:1px solid currentColor;color:inherit;background:none;transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}.btn.p{background:var(--hl);color:#0f1a36;border-color:var(--hl)}
 .card-id{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:26px}
 .mono{width:76px;height:76px;border-radius:20px;background:#2447f5;display:grid;place-items:center;font:800 30px "Bricolage Grotesque",sans-serif;margin-bottom:16px;box-shadow:0 0 0 6px rgba(36,71,245,.25)}
@@ -50,30 +53,44 @@ a{color:var(--acc)}button{font:inherit;cursor:pointer}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
 .stats div{background:rgba(255,255,255,.06);border-radius:12px;padding:12px 14px}
 .stats b{display:block;font:800 28px "Bricolage Grotesque",sans-serif}.stats span{font-size:13px;color:#aebaf0}
+.mq{background:#0d1431;color:#9fb2ff;overflow:hidden;white-space:nowrap;border-block:1px solid rgba(255,255,255,.08);padding:12px 0}
+.mq div{display:inline-block;animation:mq 38s linear infinite}.mq span{margin:0 18px;font-weight:500;font-size:14px}.mq span::before{content:"◆ ";color:var(--hl)}
+@keyframes mq{to{transform:translateX(-50%)}}
 section{padding:64px 0}
 h2.t{font-size:clamp(30px,4.4vw,44px);font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
 .sub{color:var(--mute);margin:0 0 26px;max-width:62ch}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.pill{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+.pill div{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--sh)}
+.pill h3{font-size:19px;margin:6px 0}.pill p{margin:0;color:var(--mute);font-size:15px}.pill .ic{font-size:26px}
+.quote{border-left:4px solid var(--hl);padding:4px 0 4px 18px;font:600 22px/1.35 "Bricolage Grotesque",sans-serif;margin:26px 0 0;max-width:36ch}
+.tool{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.tool input{flex:1;min-width:220px;border:1px solid var(--line);background:var(--surf);color:var(--ink);border-radius:12px;padding:11px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
 .chip{border:1px solid var(--line);background:var(--surf);color:var(--ink);border-radius:99px;padding:8px 16px;font-weight:500;transition:.15s}
 .chip:hover{border-color:var(--acc)}.chip[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
 :root[data-theme=dark] .chip[aria-pressed=true]{color:#0b1126}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chip[aria-pressed=true]{color:#0b1126}}
+#cnt{color:var(--mute);font-size:14px;margin:0 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
-.pc{all:unset;box-sizing:border-box;cursor:pointer;position:relative;overflow:hidden;background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:6px;transition:transform .18s,border-color .18s,opacity .2s}
+.pc{all:unset;box-sizing:border-box;cursor:pointer;position:relative;overflow:hidden;background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:6px;transition:transform .18s,border-color .18s}
 .pc::before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--x,50%) var(--y,0),var(--acc2),transparent 70%);opacity:0;transition:opacity .2s}
-.pc:hover::before{opacity:1}.pc>*{position:relative}
-.pc:hover{transform:translateY(-4px);border-color:var(--acc)}.pc:focus-visible{outline:3px solid var(--hl);outline-offset:2px}.pc.off{opacity:.35}
+.pc:hover::before{opacity:1}.pc>*{position:relative}.pc:hover{transform:translateY(-4px);border-color:var(--acc)}.pc:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
 .big{font:800 40px/1 "Bricolage Grotesque",sans-serif;color:var(--acc)}
 .pc .lab{color:var(--mute);font-size:14px;min-height:42px}.pc h3{font-size:19px;margin-top:6px}.meta{color:var(--mute);font-size:13px}
+.pc .pb{font-size:14.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:4px 0}
+.vb{position:absolute!important;top:16px;right:16px;background:var(--hl);color:#0f1a36;border-radius:99px;font-size:12px;font-weight:700;padding:2px 10px}
 .tg,.tags{display:flex;flex-wrap:wrap;gap:6px}.tg{margin-top:8px}.tags{margin:14px 0 18px}
 .tg span,.tags span,.sk p span{background:var(--acc2);border-radius:6px;padding:2px 9px;font-size:12.5px;font-weight:500}
-dialog{border:0;border-radius:20px;padding:0;max-width:640px;width:calc(100% - 32px);background:var(--surf);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog{border:0;border-radius:20px;padding:0;max-width:700px;width:calc(100% - 32px);background:var(--surf);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
 dialog::backdrop{background:rgba(5,9,26,.6);backdrop-filter:blur(3px)}
 dialog .in{padding:30px;position:relative;animation:pop .25s}
 @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
 dialog .x{position:absolute;right:16px;top:16px;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;width:34px;height:34px}
-dialog .big{font-size:60px}dialog .lab{color:var(--mute);margin:4px 0 16px}dialog h3{font-size:26px;margin-bottom:8px}dialog ul{padding-left:18px;margin:12px 0}
-.dbt{display:flex;flex-wrap:wrap;gap:10px}
+dialog .big{font-size:56px}dialog .lab{color:var(--mute);margin:4px 0 14px}dialog h3{font-size:26px;margin-bottom:8px}
+dialog h4{margin:16px 0 4px;font:700 13px "Instrument Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--acc)}dialog p{margin:0}dialog ul{padding-left:18px;margin:6px 0}
+.vid{aspect-ratio:16/9;width:100%;border:0;border-radius:12px;background:#000;margin-top:6px}
+.dbt{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.dbt .sp{margin-left:auto;display:flex;gap:6px}
+.dbt .sp button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;width:36px;height:36px}
 .tl{border-left:2px solid var(--line);margin:0;padding:0 0 0 24px;list-style:none}
 .tl li{position:relative;margin-bottom:28px}
 .tl li::before{content:"";position:absolute;left:-32px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px var(--acc2)}
@@ -83,9 +100,6 @@ dialog .big{font-size:60px}dialog .lab{color:var(--mute);margin:4px 0 16px}dialo
 .sk h3{font-size:18px;margin-bottom:10px}.sk p{margin:0;display:flex;flex-wrap:wrap;gap:6px}.sk p span{font-size:13.5px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:36px}
 .two h3{font-size:24px;margin-bottom:10px}.two ul{margin:0;padding-left:18px}.two li{margin-bottom:6px}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.facts div{border-left:4px solid var(--acc);padding:4px 0 4px 14px}
-.facts b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:19px}.facts span{color:var(--mute);font-size:15px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
 .gal button{all:unset;box-sizing:border-box;cursor:pointer;background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:var(--sh);transition:transform .18s,border-color .18s}
 .gal button:hover{transform:translateY(-3px);border-color:var(--acc)}.gal button:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
@@ -99,15 +113,18 @@ dialog.lbx .nv{position:absolute;top:45%;border-radius:50%;width:42px;height:42p
 .cont::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;left:-120px;bottom:-220px;background:radial-gradient(circle,#2447f5,rgba(36,71,245,0) 70%);opacity:.6}
 .cont>*{position:relative}.cont h2{font-size:clamp(28px,4vw,42px)}.cont p{max-width:52ch;color:#c5cffa}
 footer{padding:20px 0 44px;color:var(--mute);font-size:14px}
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0));transform:translateX(-50%);z-index:25;display:flex;gap:6px;background:rgba(8,13,36,.88);backdrop-filter:blur(10px);padding:6px;border-radius:99px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.dock a,.dock button{color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 16px;border-radius:99px;border:0;background:none}.dock .p{background:var(--hl);color:#0f1a36}
+#toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,20px);background:#0f1a36;color:#fff;padding:10px 18px;border-radius:10px;opacity:0;transition:.3s;z-index:40;pointer-events:none}#toast.on{opacity:1;transform:translate(-50%,0)}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
-@media print{.nav,.chips,.cta,#bar{display:none}.hero{padding-top:40px}.rv{opacity:1;transform:none}}
+@media print{.nav,.chips,.tool,.cta,.dock,#bar,.mq{display:none}.hero{padding-top:40px}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div id="bar"></div>
+<a class="skip" href="#projets">Aller aux projets</a><div id="bar"></div>
 <nav class="nav"><div class="wrap">
-<b>SKM</b><a class="n" href="#projets">Projets</a><a class="n" href="#parcours">Parcours</a><a class="n" href="#competences">Compétences</a><a class="n" href="#galerie">Galerie</a><a class="n" href="#contact">Contact</a>
+<b>SKM</b><a class="n" href="#apropos">À propos</a><a class="n" href="#projets">Projets</a><a class="n" href="#parcours">Parcours</a><a class="n" href="#competences">Compétences</a><a class="n" href="#galerie">Galerie</a><a class="n" href="#contact">Contact</a>
 <button class="th" id="th" aria-label="Changer de thème">Thème</button>
 </div></nav>
 
@@ -116,41 +133,56 @@ footer{padding:20px 0 44px;color:var(--mute);font-size:14px}
 <span class="avail"><i></i>Disponible pour un PFE 2027</span>
 <h1>Sylvain Kabange Mbuya</h1>
 <div class="role" id="role">Data Scientist</div>
-<p class="lead">Étudiant en Master 2 Big Data & Data Science Engineering à Horizon School of Digital Technologies (Sousse). Je construis des solutions de bout en bout : modèles, pipelines, assistants LLM/RAG et APIs déployées.</p>
+<div class="route"><b>Lubumbashi</b> → <b>Sousse</b> · des données à l’IA en production</div>
+<p class="lead">Étudiant en Master 2 Big Data & Data Science Engineering. Je transforme des données en solutions qui fonctionnent : modèles mesurés, pipelines, assistants LLM/RAG et APIs déployées.</p>
 <div class="cta">
 <a class="btn p" href="#projets">Voir mes projets</a>
-<a class="btn" href="#contact">Me contacter</a>
 <a class="btn" href="cv_sylvain_kabange.pdf" download>Télécharger mon CV</a>
-<a class="btn" href="https://github.com/kabangesylvain-ui">GitHub</a>
+<a class="btn" href="#contact">Me contacter</a>
 </div>
 </div>
 <aside class="card-id" aria-label="Chiffres clés">
 <div class="mono">SK</div>
 <h2>Sylvain Kabange Mbuya</h2><small>Sousse, Tunisie · Français, anglais</small>
 <div class="stats">
-<div><b data-to="15">0</b><span>projets réalisés</span></div>
+<div><b data-to="16">0</b><span>projets réalisés</span></div>
 <div><b><span data-to="100">0</span> Go</b><span>traités sur Hadoop/Spark</span></div>
 <div><b><span data-to="97.8" data-d="1">0</span> %</b><span>précision en classification</span></div>
 <div><b data-to="9">0</b><span>organismes de certification</span></div>
 </div>
 </aside>
 </div></header>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
 
-<main>
-<section id="projets"><div class="wrap">
+<main id="main">
+<section id="apropos"><div class="wrap rv">
+<h2 class="t">À propos</h2>
+<p class="sub">Un ingénieur data n’est utile que si ses résultats sont mesurés, expliqués et utilisables. C’est ma règle sur chaque projet.</p>
+<div class="pill">
+<div><span class="ic">🐘</span><h3>Big Data Engineering</h3><p>Collecter, stocker et transformer de gros volumes de données de façon fiable (Hadoop, Spark, ETL).</p></div>
+<div><span class="ic">📊</span><h3>Data Science</h3><p>Expliquer et prédire : comparer des modèles, valider, interpréter (SHAP).</p></div>
+<div><span class="ic">🤖</span><h3>AI Engineering</h3><p>Bâtir des applications avec des LLM et de la vision : RAG, fine-tuning, assistants en local.</p></div>
+<div><span class="ic">🚀</span><h3>Mise en production</h3><p>Rendre le tout utilisable : API, Docker, interface web ou mobile.</p></div>
+</div>
+<p class="quote">« Transformer les données en solutions intelligentes. »</p>
+</div></section>
+
+<section id="projets" style="padding-top:8px"><div class="wrap">
 <h2 class="t">Projets</h2>
-<p class="sub" id="psub"></p>
-<div class="chips" id="chips" role="group" aria-label="Profil recherché"></div>
+<p class="sub" id="psub">Chaque fiche explique le problème, ma solution et les résultats. Cherchez un mot-clé ou filtrez par domaine.</p>
+<div class="tool"><input id="q" type="search" placeholder="Rechercher : RAG, Spark, YOLO, Angular…  (touche /)" aria-label="Rechercher un projet"></div>
+<div class="chips" id="chips" role="group" aria-label="Domaine"></div>
+<p id="cnt" aria-live="polite"></p>
 <div class="grid" id="grid"></div>
 </div></section>
 
 <section id="parcours" style="padding-top:8px"><div class="wrap rv">
 <h2 class="t">Parcours</h2>
-<p class="sub">Trois expériences en entreprise, en data science, analytics et BI.</p>
+<p class="sub">Trois expériences en entreprise, entre la RDC et la Tunisie.</p>
 <ul class="tl">
 <li><em>2025 – 2026 · RDC</em><h3>Data Scientist, MKS</h3><ul><li>Prédiction des achats clients avec un réseau de neurones PyTorch.</li><li>Chatbots avec l’API OpenAI et intégration d’embeddings.</li></ul></li>
 <li><em>2025 · Lubumbashi, RDC</em><h3>Stagiaire Data Analytics, CS Galaxie</h3><ul><li>Analyse logistique et optimisation de tournées avec OR-Tools.</li><li>Analyse géospatiale et visualisation interactive avec Streamlit.</li></ul></li>
-<li><em>2024 · Tunisie</em><h3>Stagiaire Full Stack / BI, GFI</h3><ul><li>Application Laravel/MySQL de réservation de salles, ETL et tableaux de bord Power BI (92 réservations suivies).</li></ul></li>
+<li><em>2024 · Tunisie</em><h3>Stagiaire Full Stack / BI, GFI</h3><ul><li>Application Laravel/MySQL de réservation de salles, ETL et tableaux de bord Power BI.</li></ul></li>
 </ul>
 </div></section>
 
@@ -173,81 +205,73 @@ footer{padding:20px 0 44px;color:var(--mute);font-size:14px}
 <li>Google Data Analytics, Fractal Analytics, SkillUp GenAI, Microsoft AI Product Manager, World Bank Group AI</li></ul></div>
 </div></section>
 
-<section id="profil" style="padding-top:8px"><div class="wrap rv">
-<h2 class="t">Profil et atouts</h2>
-<p class="sub">Ce que j’apporte à une équipe, et ce que je recherche.</p>
-<div class="facts">
-<div><b>100 Go traités</b><span>Cluster Hadoop/Spark sous Docker, jobs MapReduce et pipelines PySpark.</span></div>
-<div><b>LLM en local et en production</b><span>Fine-tuning de Mistral 7B (QLoRA) et assistants avec Llama 3.2 en microservices.</span></div>
-<div><b>De la donnée à l’API</b><span>Modèles, pipelines, APIs FastAPI et déploiement Docker de bout en bout.</span></div>
-<div><b>Esprit critique</b><span>Chaque projet documente ses limites : comparaison de modèles, contrôles de cohérence, pistes d’amélioration.</span></div>
-</div>
-<div class="two" style="margin-top:34px">
-<div><h3>Stage recherché</h3><ul>
-<li><b>Type :</b> stage de fin d’études (PFE), 2027</li>
-<li><b>Domaines :</b> Data Science, Data Engineering, BI, MLOps, IA générative, vision</li>
-<li><b>Lieu :</b> Tunisie, ou à distance</li></ul></div>
-<div><h3>Langues et qualités</h3><ul>
-<li><b>Français</b> : langue maternelle</li>
-<li><b>Anglais</b> : niveau professionnel</li>
-<li>Rigueur, autonomie, esprit d’initiative, travail en équipe (Agile/Scrum)</li></ul></div>
-</div>
-</div></section>
-
 <section id="galerie" style="padding-top:8px"><div class="wrap rv">
 <h2 class="t">Galerie</h2>
-<p class="sub">Architectures, courbes et résultats issus de mes projets. Cliquez sur une image pour l’agrandir.</p>
+<p class="sub">Architectures, courbes et résultats issus de mes projets. Cliquez pour agrandir.</p>
 <div class="gal" id="gal"></div>
 </div></section>
 
 <section id="contact" style="padding-top:8px"><div class="wrap rv"><div class="cont">
 <h2>Parlons de votre stage PFE</h2>
-<p>Je cherche un stage de fin d’études en Data Science, Data Engineering, BI, MLOps ou IA. Basé à Sousse, disponible en 2027.</p>
+<p>Je cherche un stage de fin d’études (6 mois, 2027) en Data Science, Data Engineering, IA générative, vision ou MLOps. Basé à Sousse, ouvert au télétravail.</p>
 <div class="cta" style="margin-top:22px">
 <a class="btn p" href="mailto:kabangembuya99@gmail.com">kabangembuya99@gmail.com</a>
-<a class="btn" href="tel:+21654977430">+216 54 977 430</a>
+<button class="btn" id="cp">Copier l’email</button>
 <a class="btn" href="https://www.linkedin.com/in/kabange-mbuya-sylvain-a662983b2">LinkedIn</a>
+<a class="btn" href="https://github.com/kabangesylvain-ui">GitHub</a>
 <a class="btn" href="https://huggingface.co/sylvain-datascience">Hugging Face</a>
 </div></div></div></section>
 </main>
-<footer><div class="wrap">© 2026 Sylvain Kabange Mbuya · « Transformer les données en solutions intelligentes. » · <a href="#">Haut de page</a></div></footer>
+<footer><div class="wrap">© 2026 Sylvain Kabange Mbuya · <a href="#">Haut de page</a></div></footer>
 
+<div class="dock"><a href="#projets">Projets</a><a href="cv_sylvain_kabange.pdf" download>CV</a><a class="p" href="#contact">Contact</a></div>
+<div id="toast" role="status"></div>
 <dialog id="lbx" class="lbx" aria-label="Aperçu de l’image"><div class="in"><button class="x" aria-label="Fermer" onclick="lbx.close()">×</button><button class="nv pv" aria-label="Précédent" id="lpv">‹</button><img id="limg" alt=""><p id="lcap"></p><button class="nv nx" aria-label="Suivant" id="lnx">›</button></div></dialog>
 <dialog id="dlg"><div class="in" id="dbody"></div></dialog>
 
 <script>
 var G="https://github.com/kabangesylvain-ui/",RAW="https://raw.githubusercontent.com/kabangesylvain-ui/";
+/* v: vidéo de démo. {d:"ID Google Drive"} ou {y:"ID YouTube"} ou {m:"videos/fichier.mp4"} */
 var P=[
-{t:"Assistant d’analyse de protocoles cliniques",s:"Projet de fin d’études · 2026",big:"4",lab:"briques : Spring Boot, FastAPI, Angular, MySQL",tags:["ia","mlops","de"],d:"Extrait titre, phase et indication d’un protocole clinique PDF, avec un LLM exécuté en local.",b:["Backend Java 17 / Spring Boot, microservice IA FastAPI, MySQL","Llama 3.2 via Ollama et LangChain pour l’extraction structurée","Interface Angular, API documentée avec Swagger"],st:["Java","Spring Boot","FastAPI","LangChain","Ollama","Angular"],g:"clinical-assistant-ai"},
-{t:"RAG multimodal texte et image ",s:"2026",big:"3",lab:"régimes de recherche : texte→texte, texte→image, image→image",tags:["ia"],d:"Recherche augmentée sur un corpus illustré, qui cite passages et figures.",b:["CLIP, Sentence-Transformers et Qdrant (vecteurs nommés), fusion RRF","Descriptions et questions sur les images avec BLIP (VLM/VQA)","API FastAPI et interface Streamlit"],st:["LlamaIndex","CLIP","Qdrant","BLIP","Streamlit"],g:"rag-document-assistant"},
-{t:"Générateur d’emails marketing (Publicis)",s:"2026",big:"LLM",lab:"local : Ollama + llama3.2:3b",tags:["ia"],d:"Emails personnalisés par profil client et produit, avec image produit et export CSV.",b:["Prompt engineering : ton, offre et contexte adaptés au client","Images via l’API Pixabay, interface Streamlit à thèmes","Défauts documentés : balises non remplacées, mélange tu/vous"],st:["Ollama","Python","Streamlit","Pixabay API"],g:"generateur-emails-ia"},
-{t:"Assistant RAG, cas LVMH",s:"Sept.–Oct. 2026",big:"100 %",lab:"de pertinence évaluée",tags:["ia"],d:"Recherche documentaire intelligente sur un corpus d’entreprise.",b:["Pipeline complet : ingestion, embeddings, base vectorielle","Évaluation de la pertinence des réponses","Interface Streamlit interactive"],st:["LangChain","FAISS","LLM","Streamlit"],g:"rag-langchain-llm"},
-{t:"Fine-tuning de Mistral 7B",s:"Août–Sept. 2026",big:"−60 %",lab:"de temps d’entraînement",tags:["ia","mlops"],d:"Extraction d’informations dans des comptes-rendus médicaux.",b:["QLoRA : 41,94 M de paramètres entraînés (1,10 %) sur 5 000 exemples","Loss finale de 0,12, sans surapprentissage"],st:["Mistral 7B","QLoRA","PEFT","PyTorch"]},
-{t:"Churn bancaire, cas BNP Paribas",s:"2026",big:"0,87",lab:"de ROC-AUC, +29 % vs baseline (F1 0,64)",tags:["ds","mlops"],d:"Prédiction du départ de clients, exposée via une API.",b:["7 modèles comparés, interprétation avec SHAP","API REST FastAPI","ROI estimé entre 25 et 50 k€"],st:["Python","XGBoost","SHAP","FastAPI"],g:"bnp-churn-prediction"},
-{t:"Smart Agriculture",s:"2026",big:"97,8 %",lab:"de précision en classification",tags:["ds","ia"],d:"Vision par ordinateur pour détecter les maladies des plantes (54 305 images, 38 classes).",b:["Classification EfficientNet : 97,8 %","Segmentation DeepLabV3+ : IoU 95,76 %","Détection YOLOv8n : mAP50 44,9 % (le maillon faible, assumé)","API FastAPI et dashboard Streamlit"],st:["PyTorch","YOLOv8","EfficientNet","FastAPI"],g:"smart-agriculture-plant-disease"},
-{t:"RNN vs LSTM, sentiments",s:"2025",big:"84,30 %",lab:"pour le LSTM, contre 73,24 % pour le RNN",tags:["ds","ia"],d:"Classification de 50 000 critiques IMDb, avec un dashboard explicable.",b:["+11,06 points de précision pour le LSTM, soit 41 % d’erreurs en moins","Incertitude, mots influents et analyse par phrase"],st:["PyTorch","NLP","Streamlit"],g:"nlp-rnn-lstm-sentiment-analysis"},
-{t:"Prédiction du niveau de cancer",s:"Projet de Master · en équipe",big:"0,956",lab:"AUC-ROC (87 % d’accuracy)",tags:["ds"],d:"Pipeline ML de bout en bout sur 1 000 patients, encadré par Dr Khouloud Chelbi.",b:["Du EDA à l’évaluation, validation croisée 5 folds","Random Forest contre régression logistique : +6 pts d’accuracy (87 % vs 81 %)","Diagnostic du sur-apprentissage et pistes chiffrées"],st:["Python","scikit-learn","XGBoost","Pandas"],g:"Prediction-du-Niveau-de-Cancer",im:[["roc.png","Courbes ROC"],["visualisation.png","Baseline vs amélioré"]]},
-{t:"Analyse de la performance commerciale",s:"2026",big:"51 290",lab:"transactions : 12,6 M de CA, 1,47 M de profit",tags:["ds"],d:"Dashboard R Shiny déployé : catégories, régions, tendance et saisonnalité.",b:["Technology tire la rentabilité, Furniture dilue la marge (7 %)","Southeast Asia : 884 k de CA pour 2 % de marge","Rapport R Markdown reproductible"],st:["R","Shiny","Plotly","Tidyverse"],g:"Analyse-de-la-Performance-Commerciale",demo:"https://kabangesylvain-data.shinyapps.io/analyse-commerciale/"},
-{t:"Cluster Hadoop & Spark",s:"2025",big:"100 Go",lab:"de données traitées",tags:["de"],d:"Cluster distribué sous Docker : 1 NameNode, 2 DataNodes.",b:["Jobs MapReduce et pipelines PySpark","Requêtes analytiques avec Hive"],st:["Hadoop","HDFS","PySpark","Hive","Docker"]},
-{t:"Prix de l’électricité (N2EX GB)",s:"2026",big:"45 000+",lab:"observations horaires agrégées",tags:["ds"],d:"Prévision de série temporelle.",b:["Agrégation en série journalière","Comparaison Holt-Winters, Random Forest, LSTM (MAE / RMSE)"],st:["Pandas","scikit-learn","Statsmodels","LSTM"]},
-{t:"Réservation de salles et événements",s:"Stage GFI · 2024",big:"92",lab:"réservations suivies (7 salles, 4 organisateurs)",tags:["de"],d:"Application Laravel avec pipeline ETL et dashboards Power BI.",b:["Workflow de réservation à 9 statuts","Dashboards Événements, Salles, Réservations, Ressources, Utilisateurs"],st:["Laravel","MySQL","Power BI","ETL"],g:"gestion-evenements-reservation-salles"},
-{t:"TextLab, Lab 1",s:"Travaux pratiques",big:"6",lab:"tâches NLP dans une seule application",tags:["ia","ds"],d:"Sentiment, entités, mot masqué, zero-shot, recherche FAQ et recherche sémantique.",b:["Transformers, Hugging Face et Gradio","Application déployée sur Hugging Face Spaces"],st:["Transformers","Gradio","NLP"],g:"lab1-textlab",demo:"https://huggingface.co/spaces/sylvain-datascience/textlab-sylvain"},
-{t:"77 000 annonces Airbnb à Paris",s:"2024",big:"41 991",lab:"annonces exploitables après nettoyage",tags:["ds","de"],d:"Nettoyage de données massives et exploration visuelle.",b:["4 visualisations interactives : prix, cartes, heatmaps"],st:["Pandas","SQL","Plotly"]}
+{t:"Assistant d’analyse de protocoles cliniques",s:"Projet de fin d’études · 2026",big:"4",lab:"services : Spring Boot, FastAPI, Angular, MySQL",tags:["ia","fs","mlops"],pb:"Les protocoles d’essais cliniques sont des PDF longs et non structurés, lus à la main.",so:"Un LLM local (Llama 3.2) en extrait titre, phase et indication ; les résultats sont stockés et affichés dans une interface web.",b:["Documents traités 100 % en local, donc confidentiels","API typée et documentée (Swagger)","Limite assumée : petit modèle, relecture humaine requise"],st:["Java","Spring Boot","FastAPI","LangChain","Ollama","Angular"],g:"clinical-assistant-ai"},
+{t:"RAG multimodal texte et image",s:"2026",big:"3",lab:"régimes : texte→texte, texte→image, image→image",tags:["ia"],pb:"Un RAG classique ne voit que le texte et répond « voir la figure 4 » sans la montrer.",so:"Texte et images sont indexés ensemble (CLIP, Qdrant) ; la réponse cite passages et figures localisables.",b:["Fusion RRF de scores non comparables","Description et questions sur les images (BLIP)","Corpus de test réduit : valide le mécanisme, pas la performance"],st:["LlamaIndex","CLIP","Qdrant","BLIP","Streamlit"],g:"rag-document-assistant"},
+{t:"Plateforme audio : PDF vers livre audio",s:"2026",big:"5",lab:"langues, voix au choix, web et mobile",tags:["ia","fs","mlops"],pb:"Les PDF sont peu accessibles aux personnes malvoyantes ou à celles qui veulent écouter en déplacement.",so:"Conversion PDF, traduction puis synthèse vocale par chapitres, avec comptes sécurisés (Keycloak) et clients Angular et Flutter.",b:["6 services conteneurisés, authentification OAuth2/JWT","Limite assumée : texte envoyé à des services en ligne"],st:["Spring Boot","FastAPI","Angular","Flutter","Keycloak","Docker"],g:"plateforme-audio"},
+{t:"Générateur d’emails marketing (Publicis)",s:"2026",big:"LLM",lab:"local : Ollama + llama3.2:3b",tags:["ia"],pb:"Écrire des emails personnalisés à la main est lent et finit générique.",so:"Le profil du client et le produit nourrissent le prompt ; le LLM écrit l’email, une image est ajoutée et l’export se fait en CSV.",b:["Ton et offre adaptés à chaque client","Défauts documentés : balises non remplacées, mélange tu/vous"],st:["Ollama","Python","Streamlit","Pixabay API"],g:"generateur-emails-ia"},
+{t:"Assistant RAG, cas LVMH",s:"Sept.–Oct. 2026",big:"100 %",lab:"de pertinence évaluée",tags:["ia"],pb:"Retrouver une information dans un gros corpus d’entreprise prend du temps.",so:"Un pipeline RAG (ingestion, embeddings, base vectorielle FAISS) répond aux questions via une interface Streamlit.",b:["Réponses évaluées sur leur pertinence","Précision de l’échantillon de test à documenter"],st:["LangChain","FAISS","LLM","Streamlit"],g:"rag-langchain-llm"},
+{t:"Fine-tuning de Mistral 7B",s:"Août–Sept. 2026",big:"−60 %",lab:"de temps d’entraînement",tags:["ia","mlops"],pb:"Adapter un LLM de 7 milliards de paramètres à un domaine médical coûte cher en calcul.",so:"QLoRA n’entraîne que 1,10 % des paramètres (41,94 M) sur 5 000 comptes-rendus.",b:["Loss finale de 0,12, sans surapprentissage","Temps d’entraînement réduit de 60 %"],st:["Mistral 7B","QLoRA","PEFT","PyTorch"]},
+{t:"Smart Agriculture",s:"2026",big:"97,8 %",lab:"de précision en classification",tags:["ds","ia"],pb:"Repérer à l’œil les maladies des feuilles est lent et coûteux.",so:"Trois modèles sur 54 305 images (38 classes) : classer, détecter et segmenter la zone malade, exposés par API et dashboard.",b:["Classification EfficientNet : 97,8 %","Segmentation DeepLabV3+ : IoU 95,76 %","Détection YOLOv8n : mAP50 44,9 % (maillon faible, assumé)"],st:["PyTorch","YOLOv8","EfficientNet","FastAPI"],g:"smart-agriculture-plant-disease",v:{d:"1D3X0OknKJvb_A9PUGH0aEeouIggXTfbv"}},
+{t:"RNN vs LSTM, sentiments",s:"2025",big:"84,30 %",lab:"LSTM contre 73,24 % pour le RNN",tags:["ds","ia"],pb:"Un LSTM justifie-t-il son coût face à un RNN simple ?",so:"Deux réseaux bidirectionnels comparés sur 50 000 critiques IMDb, avec un dashboard qui affiche incertitude et mots influents.",b:["+11,06 points d’accuracy, soit 41 % d’erreurs en moins","Temps d’inférence environ 2,2 fois plus long"],st:["PyTorch","NLP","Streamlit"],g:"nlp-rnn-lstm-sentiment-analysis"},
+{t:"Churn bancaire, cas BNP Paribas",s:"2026",big:"0,87",lab:"de ROC-AUC, +29 % vs baseline",tags:["ds","mlops"],pb:"Une banque veut savoir quels clients risquent de partir pour agir avant.",so:"Sept modèles comparés, explicabilité avec SHAP, résultat exposé par une API FastAPI.",b:["F1 de 0,64","ROI estimé entre 25 et 50 k€"],st:["Python","XGBoost","SHAP","FastAPI"],g:"bnp-churn-prediction"},
+{t:"Prédiction du niveau de cancer",s:"Projet de Master · en équipe",big:"0,956",lab:"AUC-ROC (87 % d’accuracy)",tags:["ds"],pb:"Prédire un niveau de gravité à partir de 9 variables sur 1 000 patients.",so:"Pipeline complet, Random Forest contre régression logistique, validation croisée 5 folds, diagnostic du sur-apprentissage.",b:["+6 points d’accuracy (87 % vs 81 %)","Encadré par Dr Khouloud Chelbi"],st:["Python","scikit-learn","XGBoost","Pandas"],g:"Prediction-du-Niveau-de-Cancer",im:[["roc.png","Courbes ROC"],["visualisation.png","Baseline vs amélioré"]]},
+{t:"Analyse de la performance commerciale",s:"2026",big:"51 290",lab:"transactions : 12,6 M de CA, 1,47 M de profit",tags:["ds"],pb:"Une équipe commerciale ne voit pas où l’activité crée ou détruit de la valeur.",so:"Un dashboard R Shiny déployé en ligne croise catégories, régions, tendance et saisonnalité.",b:["Technology tire la rentabilité, Furniture dilue la marge (7 %)","Southeast Asia : 884 k de CA pour 2 % de marge"],st:["R","Shiny","Plotly","Tidyverse"],g:"Analyse-de-la-Performance-Commerciale",demo:"https://kabangesylvain-data.shinyapps.io/analyse-commerciale/"},
+{t:"Cluster Hadoop & Spark",s:"2025",big:"100 Go",lab:"de données traitées",tags:["de"],pb:"Une seule machine ne traite pas 100 Go efficacement.",so:"Un cluster Docker (1 NameNode, 2 DataNodes) exécute des jobs MapReduce, PySpark et des requêtes Hive.",b:["Traitement distribué de bout en bout"],st:["Hadoop","HDFS","PySpark","Hive","Docker"]},
+{t:"Prix de l’électricité (N2EX GB)",s:"2026",big:"45 000+",lab:"observations horaires agrégées",tags:["ds"],pb:"Anticiper les prix d’un marché volatil.",so:"Série agrégée par jour, puis Holt-Winters, Random Forest et LSTM comparés (MAE, RMSE).",b:["Comparaison de trois familles de modèles"],st:["Pandas","scikit-learn","Statsmodels","LSTM"]},
+{t:"Réservation de salles et événements",s:"Stage GFI · 2024",big:"92",lab:"réservations suivies (7 salles, 4 organisateurs)",tags:["de","fs"],pb:"Les réservations manuelles créaient des conflits de planning.",so:"Une application Laravel avec workflow à 9 statuts, un ETL et cinq dashboards Power BI.",b:["Suivi du taux d’occupation","Dashboards Événements, Salles, Réservations, Ressources, Utilisateurs"],st:["Laravel","MySQL","Power BI","ETL"],g:"gestion-evenements-reservation-salles"},
+{t:"TextLab, Lab 1",s:"Travaux pratiques",big:"6",lab:"tâches NLP dans une application",tags:["ia","ds"],pb:"Découvrir ce que de petits modèles BERT savent faire.",so:"Sentiment, entités, mot masqué, zero-shot, FAQ et recherche sémantique dans une application Gradio déployée.",b:["Application en ligne sur Hugging Face Spaces"],st:["Transformers","Gradio","NLP"],g:"lab1-textlab",demo:"https://huggingface.co/spaces/sylvain-datascience/textlab-sylvain"},
+{t:"77 000 annonces Airbnb à Paris",s:"2024",big:"41 991",lab:"annonces exploitables après nettoyage",tags:["ds","de"],pb:"Des données massives et sales rendent toute analyse trompeuse.",so:"Nettoyage rigoureux, puis quatre visualisations interactives : prix, cartes, heatmaps.",b:["54 % des annonces seulement étaient exploitables"],st:["Pandas","SQL","Plotly"]}
 ];
-var S=[["Vision & Deep Learning","PyTorch,TensorFlow,YOLOv8,CNN,Vision Transformers,EfficientNet,OpenCV,CLIP,BERT"],["IA générative & RAG","LangChain,LangGraph,LlamaIndex,OpenAI,Mistral,Llama 3.2,FAISS,Chroma,Qdrant,QLoRA,PEFT"],["Machine Learning","Scikit-learn,XGBoost,LightGBM,CatBoost,SHAP,Séries temporelles"],["Data Engineering","Apache Spark,Hadoop,Hive,Kafka,ETL,PyMuPDF"],["Cloud & MLOps","AWS (SageMaker, S3, Lambda),Azure,Docker,Kubernetes,MLflow,FastAPI,CI/CD"],["BI & bases de données","Power BI,Tableau,Snowflake,MySQL,PostgreSQL,MongoDB,Streamlit,Plotly"],["Langages & méthodes","Python,SQL,R,Java,Scala,C++,TypeScript,Bash,Agile/Scrum"]];
-var R={all:"Tous",ds:"Data Science",de:"Data Engineering",mlops:"MLOps",ia:"IA générative"},cur="all";
-var $=function(i){return document.getElementById(i)},dlg=$("dlg");
+var S=[["Vision & Deep Learning","PyTorch,TensorFlow,YOLOv8,CNN,Vision Transformers,EfficientNet,OpenCV,CLIP,BERT"],["IA générative & RAG","LangChain,LangGraph,LlamaIndex,OpenAI,Mistral,Llama 3.2,FAISS,Chroma,Qdrant,QLoRA,PEFT"],["Machine Learning","Scikit-learn,XGBoost,LightGBM,CatBoost,SHAP,Séries temporelles"],["Data Engineering","Apache Spark,Hadoop,Hive,Kafka,ETL,PyMuPDF"],["Cloud & MLOps","AWS (SageMaker, S3, Lambda),Azure,Docker,Kubernetes,MLflow,FastAPI,CI/CD"],["BI & bases de données","Power BI,Tableau,Snowflake,MySQL,PostgreSQL,MongoDB,Streamlit,Plotly"],["Développement","Java / Spring Boot,Angular,Flutter,Laravel,OAuth2 / Keycloak"],["Langages & méthodes","Python,SQL,R,Java,Scala,C++,TypeScript,Bash,Agile/Scrum"]];
+var R={all:"Tous",ds:"Data Science",ia:"IA & LLM",de:"Data Engineering",mlops:"MLOps",fs:"Full stack"},cur="all",qs="",cu=[];
+var $=function(i){return document.getElementById(i)},dlg=$("dlg"),lbx=$("lbx");
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
-function match(p){return cur==="all"||p.tags.indexOf(cur)>-1}
+function ok(p){var t=(p.t+" "+p.pb+" "+p.so+" "+p.st.join(" ")).toLowerCase();return(cur==="all"||p.tags.indexOf(cur)>-1)&&(!qs||t.indexOf(qs)>-1)}
 function chips(){var c=$("chips");c.innerHTML="";Object.keys(R).forEach(function(k){var b=document.createElement("button");b.className="chip";b.textContent=R[k];b.setAttribute("aria-pressed",k===cur);b.onclick=function(){cur=k;chips();grid()};c.appendChild(b)})}
-function grid(){var g=$("grid");g.innerHTML="";P.map(function(p,i){return{p:p,i:i}}).sort(function(a,b){return match(b.p)-match(a.p)||a.i-b.i}).forEach(function(o){var p=o.p,b=document.createElement("button");b.className="pc"+(match(p)?"":" off");b.innerHTML="<div class=big>"+esc(p.big)+"</div><div class=lab>"+esc(p.lab)+"</div><h3>"+esc(p.t)+"</h3><div class=meta>"+esc(p.s)+"</div><div class=tg>"+p.st.slice(0,4).map(function(x){return"<span>"+esc(x)+"</span>"}).join("")+"</div>";b.onclick=function(){showP(p)};b.onmousemove=function(e){var r=b.getBoundingClientRect();b.style.setProperty("--x",e.clientX-r.left+"px");b.style.setProperty("--y",e.clientY-r.top+"px")};g.appendChild(b)});
-$("psub").textContent=cur==="all"?"Choisissez le profil que vous recrutez : les projets les plus pertinents passent en premier. Cliquez sur une carte pour le détail.":"Projets en rapport avec « "+R[cur]+" » en tête de liste."}
-function showP(p){var h="<button class=x aria-label=Fermer onclick=\"dlg.close()\">×</button><div class=big>"+esc(p.big)+"</div><div class=lab>"+esc(p.lab)+"</div><h3>"+esc(p.t)+"</h3><p>"+esc(p.d)+"</p><ul>"+p.b.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+"</ul><div class=tags>"+p.st.map(function(x){return"<span>"+esc(x)+"</span>"}).join("")+"</div>";
-if(p.im)h+="<div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0'>"+p.im.map(function(i){return"<img loading=lazy style='width:100%;border-radius:10px;border:1px solid var(--line);background:#fff' src='"+RAW+p.g+"/main/data/"+i[0]+"' alt='"+esc(i[1])+"' onerror=\"this.remove()\">"}).join("")+"</div>";
-h+="<div class=dbt>"+(p.demo?"<a class='btn p' href='"+p.demo+"'>Voir la démo en ligne</a>":"")+(p.g?"<a class='btn "+(p.demo?"":"p")+"' href='"+G+p.g+"'>Voir le code sur GitHub</a>":"")+"</div>";
-$("dbody").innerHTML=h;dlg.showModal?dlg.showModal():dlg.setAttribute("open","")}
+function grid(){var g=$("grid");g.innerHTML="";cu=P.filter(ok);cu.forEach(function(p){var b=document.createElement("button");b.className="pc";b.innerHTML=(p.v?"<span class=vb>▶ Démo vidéo</span>":"")+"<div class=big>"+esc(p.big)+"</div><div class=lab>"+esc(p.lab)+"</div><h3>"+esc(p.t)+"</h3><div class=meta>"+esc(p.s)+"</div><div class=pb>"+esc(p.pb)+"</div><div class=tg>"+p.st.slice(0,4).map(function(x){return"<span>"+esc(x)+"</span>"}).join("")+"</div>";b.onclick=function(){showP(p)};b.onmousemove=function(e){var r=b.getBoundingClientRect();b.style.setProperty("--x",e.clientX-r.left+"px");b.style.setProperty("--y",e.clientY-r.top+"px")};g.appendChild(b)});
+$("cnt").textContent=cu.length?cu.length+" projet"+(cu.length>1?"s":"")+" affiché"+(cu.length>1?"s":""):"Aucun projet ne correspond : essayez un autre mot."}
+function vid(v){if(v.d)return"<iframe class=vid loading=lazy allow='autoplay;fullscreen' allowfullscreen src='https://drive.google.com/file/d/"+v.d+"/preview'></iframe>";if(v.y)return"<iframe class=vid loading=lazy allowfullscreen src='https://www.youtube-nocookie.com/embed/"+v.y+"'></iframe>";return"<video class=vid controls preload=metadata src='"+esc(v.m)+"'></video>"}
+function showP(p){var i=cu.indexOf(p),h="<button class=x aria-label=Fermer onclick=\"dlg.close()\">×</button><div class=big>"+esc(p.big)+"</div><div class=lab>"+esc(p.lab)+"</div><h3>"+esc(p.t)+"</h3><h4>Le problème</h4><p>"+esc(p.pb)+"</p><h4>Ma solution</h4><p>"+esc(p.so)+"</p><h4>Résultats</h4><ul>"+p.b.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+"</ul>";
+if(p.v)h+="<h4>Démo vidéo</h4>"+vid(p.v);
+h+="<div class=tags>"+p.st.map(function(x){return"<span>"+esc(x)+"</span>"}).join("")+"</div>";
+if(p.im)h+="<div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:0 0 14px'>"+p.im.map(function(m){return"<img loading=lazy style='width:100%;border-radius:10px;border:1px solid var(--line);background:#fff' src='"+RAW+p.g+"/main/data/"+m[0]+"' alt='"+esc(m[1])+"' onerror=\"this.remove()\">"}).join("")+"</div>";
+h+="<div class=dbt>"+(p.demo?"<a class='btn p' href='"+p.demo+"'>Démo en ligne</a>":"")+(p.g?"<a class='btn"+(p.demo?"":" p")+"' href='"+G+p.g+"'>Code sur GitHub</a>":"")+"<span class=sp><button aria-label='Projet précédent' onclick='nav(-1)'>‹</button><button aria-label='Projet suivant' onclick='nav(1)'>›</button></span></div>";
+$("dbody").innerHTML=h;cp=p;dlg.open||(dlg.showModal?dlg.showModal():dlg.setAttribute("open",""))}
+var cp;function nav(d){var n=cu.length,i=(cu.indexOf(cp)+d+n)%n;showP(cu[i])}
 dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
+dlg.addEventListener("close",function(){$("dbody").innerHTML=""});
+$("q").oninput=function(){qs=this.value.trim().toLowerCase();grid()};
+document.addEventListener("keydown",function(e){if(e.key==="/"&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$("q").focus()}if(dlg.open){if(e.key==="ArrowLeft")nav(-1);if(e.key==="ArrowRight")nav(1)}});
 $("sk").innerHTML=S.map(function(s){return"<div><h3>"+s[0]+"</h3><p>"+s[1].split(",").map(function(x){return"<span>"+esc(x)+"</span>"}).join("")+"</p></div>"}).join("");
+var T="Python,PyTorch,LangChain,LlamaIndex,Qdrant,Spark,Hadoop,FastAPI,Spring Boot,Angular,Flutter,Docker,Keycloak,YOLOv8,CLIP,QLoRA,Power BI,R Shiny".split(",").map(function(x){return"<span>"+x+"</span>"}).join("");$("mq").innerHTML=T+T;
 chips();grid();
 var reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
 document.querySelectorAll("[data-to]").forEach(function(el){var to=+el.dataset.to,d=+(el.dataset.d||0),t0=null;function f(v){return v.toLocaleString("fr-FR",{minimumFractionDigits:d,maximumFractionDigits:d})}
@@ -255,13 +279,14 @@ if(reduce){el.textContent=f(to);return}
 function step(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1);el.textContent=f(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)}requestAnimationFrame(step)});
 var roles=["Data Scientist","AI Engineer","Data Engineer","Ingénieur MLOps"],ri=0,rc=0,del=false,re=$("role");
 if(!reduce){(function tick(){var w=roles[ri];rc+=del?-1:1;re.textContent=w.slice(0,rc);var s=del?35:70;if(!del&&rc===w.length){del=true;s=1600}else if(del&&rc===0){del=false;ri=(ri+1)%roles.length;s=300}setTimeout(tick,s)})()}
-/* progression + apparition au défilement */
-addEventListener("scroll",function(){var h=document.documentElement;$("bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+"%"},{passive:true});
+var secs=[].slice.call(document.querySelectorAll("section[id]")),links=document.querySelectorAll(".nav a.n");
+addEventListener("scroll",function(){var h=document.documentElement;$("bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+"%";var cur2="";secs.forEach(function(s){if(s.getBoundingClientRect().top<120)cur2=s.id});links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+cur2)})},{passive:true});
 if("IntersectionObserver"in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});document.querySelectorAll(".rv").forEach(function(e){io.observe(e)})}else document.querySelectorAll(".rv").forEach(function(e){e.classList.add("in")});
-/* galerie */
+function toast(m){var t=$("toast");t.textContent=m;t.classList.add("on");setTimeout(function(){t.classList.remove("on")},2000)}
+$("cp").onclick=function(){var m="kabangembuya99@gmail.com";(navigator.clipboard?navigator.clipboard.writeText(m):Promise.reject()).then(function(){toast("Email copié")},function(){toast(m)})};
 var CR=RAW+"Prediction-du-Niveau-de-Cancer/main/data/";
 var GAL=[["images/Architecture.png","Architecture","Projet"],["images/Classification.png","Classification","Résultats"],["images/RNN et LSTM.png","RNN et LSTM","NLP"],["images/Distribution.png","Distribution","Analyse"],["images/Graphique.png","Graphique","Analyse"],["images/Matrice de confusion.png","Matrice de confusion","Évaluation"],["images/capteur IO.png","Capteurs IoT","Projet"],[CR+"roc.png","Courbes ROC","Prédiction du cancer"],[CR+"visualisation.png","Baseline et modèle amélioré","Prédiction du cancer"],[CR+"matrice.png","Matrice de corrélation","Prédiction du cancer"],[CR+"courbe.png","Courbe d’apprentissage","Prédiction du cancer"]];
-var galEl=$("gal"),lbx=$("lbx"),li=0;
+var galEl=$("gal"),li=0;
 function vis(){return GAL.filter(function(g){return g.ok})}
 GAL.forEach(function(g){var b=document.createElement("button");b.type="button";b.hidden=true;var im=new Image();im.loading="lazy";im.alt=g[1];im.src=encodeURI(g[0]);im.onload=function(){g.ok=true;b.hidden=false};im.onerror=function(){b.remove()};b.appendChild(im);b.insertAdjacentHTML("beforeend","<span>"+esc(g[1])+"<br><small>"+esc(g[2])+"</small></span>");b.onclick=function(){li=vis().indexOf(g);showL();lbx.showModal?lbx.showModal():lbx.setAttribute("open","")};galEl.appendChild(b)});
 function showL(){var g=vis()[li];if(!g)return;$("limg").src=encodeURI(g[0]);$("limg").alt=g[1];$("lcap").textContent=g[1]}
